@@ -13,7 +13,7 @@ I build web, mobile and AI products from idea to production. I am CTO of KVRA Ag
 - **D'Lamark Productions**: event ticketing that has sold real tickets at [dlamark.com](https://dlamark.com) since October 2026, with guest checkout, QR tickets in Apple and Google Wallet, and a door scanner that works offline.
 - **CAA Suite**: a desktop app (Electron, React, TypeScript, Supabase) where AI agents take social-media videos from script to publishing. It has 25 packages and custom MCP servers that expose 60 tools. Its video engine produced Delamark's product videos.
 - **KVRA Orquesta**: an agent harness on Claude Code that our team uses daily. It coordinates agents, runs independent reviewers and scripted gates, and a benchmark decides which model does each job. In the two projects built with its plan-first method, 120 of 124 pieces passed their check on the first try.
-- **[uccontigo.edu.co](https://uccontigo.edu.co)**: the new website of a university in Barranquilla, live and edited by its own staff.
+- **[UC Contigo](https://jerickcastro.pages.dev/work/uc-contigo/)**: a React 19 website with a Sanity CMS for a private university in Barranquilla, with on-page editing, an assistant on Gemini and about 900 automated tests. Delivered with its repository and a 131-page handover document.
 - **[bondi-wellness.pages.dev](https://bondi-wellness.pages.dev)**: a hotel site in Spanish and English that plays like a film as you scroll, built in one day with my plan-first method.
 - **Toro Estates Group**: the site of a real estate brokerage in Florida and Puerto Rico, where the home page goes from Miami at night to morning as you scroll. Not yet launched; there is an unconnected [preview](https://toro-estates-vista-previa.pages.dev).
 
